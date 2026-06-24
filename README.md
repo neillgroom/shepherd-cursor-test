@@ -1,5 +1,7 @@
 # shepherd-cursor-test
 
+[![CI](https://github.com/neillgroom/shepherd-cursor-test/actions/workflows/ci.yml/badge.svg)](https://github.com/neillgroom/shepherd-cursor-test/actions/workflows/ci.yml)
+
 Pilot and smoke target for Shepherd Phase 3 Cursor SDK executor.
 
 - Created: 2026-05-22
